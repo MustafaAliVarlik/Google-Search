@@ -1,0 +1,38 @@
+.form-control {
+    color: black;
+    width: 450px;
+    background-color: #47474d;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 18px;
+    outline: none;
+}
+body {
+    margin: 0;
+    height: 100vh;
+    background-color:#202124;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+h1 {
+    color: gray;
+    font-family: Arial, sans-serif;
+    font-size: 100px;
+}
+.container {
+      display: flex;
+      flex-direction: column;  
+      align-items: center;     
+      gap: 15px;               
+      text-align: center;
+}
+.btn-primary {
+    background-color: gray;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 18px;
+    cursor: pointer;
+}
